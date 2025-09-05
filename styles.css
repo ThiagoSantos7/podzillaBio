@@ -47,6 +47,15 @@ body {
   gap: 15px;
 }
 
+.title-p {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
 .h2-title {
   font-size: 20px;
   color: #e8dee9;
@@ -118,4 +127,35 @@ footer {
   position: absolute;
   bottom: 0;
   margin-bottom: 15px;
+}
+
+@media (max-width: 644px) {
+  #logo {
+    width: 150px;
+    height: 150px;
+  }
+
+  .h2-title {
+    font-size: 18px;
+  }
+
+  .p-main {
+    font-size: 14px;
+  }
+
+  .img-link {
+    width: 30px;
+  }
+
+  .midias {
+    width: 320px;
+    font-size: 14px;
+  }
+
+  footer {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 12px;
+    font-size: 10px;
+  }
 }
