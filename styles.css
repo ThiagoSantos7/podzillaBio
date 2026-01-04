@@ -20,12 +20,12 @@ body {
   width: 200px;
   height: 200px;
   border-radius: 50%;
-  transition: 0.2s;
+  transition: 0.4s;
   box-shadow: 2px 3px 10px #5b3372;
 }
 
 #logo:hover {
-  transform: translateY(-2px);
+  transform: scale(1.1);
 }
 
 .img-link {
@@ -76,7 +76,7 @@ body {
 }
 
 .a-link {
-  transition: 0.2s;
+  transition: 0.4s;
 }
 
 .a-link:active {
@@ -84,7 +84,7 @@ body {
 }
 
 .a-link:hover {
-  transform: translateY(-2px);
+  transform: scale(1.04);
 }
 
 .container-buttons {
@@ -106,12 +106,12 @@ body {
   padding: 20px 20px;
   font-size: 16px;
   cursor: pointer;
-  transition: 0.2s;
+  transition: 0.4s;
   box-shadow: 2px 3px 10px #5b3372;
 }
 
 .midias:hover {
-  transform: translateY(-2px);
+  transform: scale(1.04);
 }
 
 .midias:active {
@@ -134,8 +134,7 @@ footer {
     width: 150px;
     height: 150px;
   }
-
-  .h2-title {
+  g .h2-title {
     font-size: 18px;
   }
 
